@@ -1,0 +1,7 @@
+# Permanent redirects for hosts that support the Netlify _redirects format.
+# If your host does not read this file, the small HTML redirect pages still work.
+/technology.html  /services.html#software        301
+/branding.html    /services.html#branding        301
+/academy.html     /services.html#training        301
+/engine.html      /services.html#how-we-work     301
+/sounds.html      /about.html                    301
