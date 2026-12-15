@@ -225,7 +225,7 @@ body.nav-open { overflow: hidden; }
   pointer-events: none;
 }
 .hero-stage-title { font-size: 21px; letter-spacing: -.025em; }
-.hero-product-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
+.hero-product-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
 .hero-product {
   min-width: 0; min-height: 148px; padding: 16px 8px 12px;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
